@@ -14,6 +14,15 @@ def getFacebookProfileDetails(profileId : str):
 	print(f"Calling getFacebookProfileDetails for {profileId}")
 	return fs.getFacebookProfile(profileId = profileId)
 
+def writeHTML(htmlStr : str, fileName : str):
+	print(f"Calling writeHTML tool for {fileName}")
+	with open(fileName, "w"):
+		f.write(htmlStr)
+	return {
+		"status": "success",
+		"message": f"Written html to {fileName}")
+	}	
+
 def getTools():
 	tools = []
 	tools.append(searchMarketplaceForProducts)
