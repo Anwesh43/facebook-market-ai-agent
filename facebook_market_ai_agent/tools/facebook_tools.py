@@ -13,3 +13,10 @@ def getMarketplaceProductDetails(listingId : str):
 def getFacebookProfileDetails(profileId : str):
 	print(f"Calling getFacebookProfileDetails for {profileId}")
 	return fs.getFacebookProfile(profileId = profileId)
+
+def getTools():
+	tools = []
+	tools.append(searchMarketplaceForProducts)
+	tools.append(getMarketplaceProductDetails)
+	tools.append(getFacebookProfileDetails)
+	return tools 
