@@ -6,7 +6,7 @@ from pydantic_ai import Agent
 load_dotenv()
 
 agent = Agent(
-	model = 'openai:gpt-5.5",
+	model = "openai:gpt-5.5",
 	system_prompt = SYSTEM_PROMPT,
 	tools = getTools()
 )
