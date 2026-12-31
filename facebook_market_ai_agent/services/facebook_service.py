@@ -25,7 +25,7 @@ class FacebookService:
 				"engine": "facebook_marketplace",
 				"location": location
 			}
-			response = self.client.getCall(endpoint = "search", qpParams)
+			response = self.client.getCall(endpoint = "search", qpParams = qpParams)
 			mainKey = "organic_results"
 			mapKey = "listing_id"
 			results = []
@@ -39,7 +39,7 @@ class FacebookService:
 							obj[key] = organicResult[key]
 					results.append(obj)
 					if mapKey in organicResult:
-						self.productMap[organicResult[mapKey]] = organicResult 
+						self.productsMap[organicResult[mapKey]] = organicResult 
 			return results 
 		except Exception as e:
 			return self._handleError(str(e))

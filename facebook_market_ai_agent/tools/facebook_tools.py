@@ -7,9 +7,9 @@ def searchMarketplaceForProducts(query: str, location: str):
 	return fs.searchMarketplaceForProducts(query = query, location = location)
 
 def getMarketplaceProductDetails(listingId : str):
-	print(f"Calling getMarketplaceProductDetails for {productId}")
+	print(f"Calling getMarketplaceProductDetails for {listingId}")
 	return fs.getProductDetails(listingId = listingId)
 
 def getFacebookProfileDetails(profileId : str):
 	print(f"Calling getFacebookProfileDetails for {profileId}")
-	return fs.getFacebookProfile(profileId = profileId))
+	return fs.getFacebookProfile(profileId = profileId)
