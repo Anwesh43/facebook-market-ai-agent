@@ -28,4 +28,5 @@ def getTools():
 	tools.append(searchMarketplaceForProducts)
 	tools.append(getMarketplaceProductDetails)
 	tools.append(getFacebookProfileDetails)
+	tools.append(writeHTML)
 	return tools 
